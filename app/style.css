@@ -1,0 +1,528 @@
+* {
+  box-sizing: border-box;
+}
+:root {
+  --ink: #14372e;
+  --pine: #0d2b23;
+  --paper: #f7f6ef;
+  --lime: #bfd77d;
+  --line: #c4cebe;
+}
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font:
+    400 17px/1.62 Inter,
+    sans-serif;
+  overflow-wrap: anywhere;
+}
+.wrap {
+  width: min(88%, 1140px);
+  margin: auto;
+}
+a {
+  color: inherit;
+  text-underline-offset: 4px;
+}
+a:hover {
+  text-decoration-thickness: 2px;
+}
+a:focus-visible,
+summary:focus-visible,
+button:focus-visible,
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 3px solid #b65525;
+  outline-offset: 4px;
+}
+.skip {
+  position: absolute;
+  top: -120px;
+  background: white;
+  padding: 15px;
+  z-index: 5;
+}
+.skip:focus {
+  top: 5px;
+}
+header {
+  background: white;
+  position: relative;
+  z-index: 2;
+}
+header .wrap,
+nav,
+footer .wrap,
+.end {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: clamp(20px, 3vw, 48px);
+}
+header img {
+  display: block;
+}
+nav a,
+.more,
+.btn {
+  font-weight: 700;
+  font-size: 15px;
+}
+nav a {
+  text-decoration: none;
+}
+nav a:hover,
+nav a[aria-current="page"]:not(.btn) {
+  text-decoration: underline;
+  text-underline-offset: 7px;
+}
+button,
+summary {
+  cursor: pointer;
+}
+.menu {
+  display: none;
+}
+.btn {
+  background: var(--lime);
+  color: var(--pine);
+  padding: 16px 26px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 22px;
+  text-decoration: none;
+  border: none;
+  font-family: inherit;
+  line-height: 1.35;
+  min-height: 54px;
+}
+header .btn {
+  background: var(--ink);
+  color: white;
+  padding: 12px 22px;
+  min-height: 48px;
+}
+.btn:after {
+  content: "→";
+  font: 24px/16px Inter;
+}
+.btn:hover {
+  background: #d6ed99;
+  color: #102d25;
+}
+.hero,
+.dark,
+footer {
+  background: var(--pine);
+  color: white;
+}
+.hero {
+  background-image:
+    linear-gradient(
+      90deg,
+      #092a22 0%,
+      #092a22f2 26%,
+      #092a2280 55%,
+      transparent 85%
+    ),
+    url("/images/property.jpg");
+  background-size:
+    cover,
+    75% auto;
+  background-repeat: no-repeat;
+  background-position:
+    center,
+    right 44%;
+}
+.pitch {
+  padding: clamp(68px, 6vw, 100px) 0;
+  width: 54%;
+}
+.tag {
+  display: block;
+  text-transform: uppercase;
+  font-weight: 700;
+  color: #48614d;
+  font-size: 12px;
+  line-height: 1.45;
+  letter-spacing: 1.6px;
+}
+.hero .tag,
+.dark .tag {
+  color: var(--lime);
+}
+h1,
+h2,
+h3,
+p,
+figure,
+ol {
+  margin: 0;
+}
+h1 {
+  font:
+    700 clamp(51px, 5.8vw, 84px)/0.99 "Barlow Condensed",
+    sans-serif;
+  letter-spacing: -0.016em;
+  margin: 21px 0;
+}
+h2 {
+  font:
+    700 clamp(29px, 3.15vw, 46px)/1.16 Lora,
+    serif;
+  letter-spacing: -0.027em;
+  margin: 16px 0 22px;
+}
+h3 {
+  font: 700 23px/1.32 Lora;
+  margin: 0 0 12px;
+}
+p + p,
+p + h3,
+.more + p {
+  margin-top: 24px;
+}
+.pitch p,
+.intro p {
+  max-width: 53ch;
+  line-height: 1.55;
+  font-size: clamp(17px, 1.35vw, 20px);
+}
+.pitch p {
+  max-width: 46ch;
+}
+.pitch .btn,
+.legal .btn,
+.more {
+  margin-top: 26px;
+}
+.more {
+  display: inline-block;
+}
+.pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  gap: 0 8%;
+  padding-block: clamp(60px, 7vw, 106px);
+}
+.field > div:first-child {
+  align-self: end;
+}
+.field > div:last-child {
+  align-self: start;
+  margin-top: 16px;
+}
+.field figure {
+  grid-row: 1/3;
+  grid-column: 2;
+}
+svg {
+  width: 100%;
+  display: block;
+}
+figcaption {
+  display: flex;
+  gap: 7%;
+  font-size: 13px;
+  font-weight: 700;
+  margin-top: 14px;
+}
+figcaption span:before {
+  content: "";
+  width: 26px;
+  border-top: 3px solid;
+  display: inline-block;
+  vertical-align: middle;
+  margin-right: 9px;
+}
+figcaption span:first-child:before {
+  border-top: 3px dashed #914022;
+}
+ol {
+  list-style: none;
+  counter-reset: row;
+  padding: 0;
+}
+li {
+  margin-bottom: 10px;
+}
+ol > li {
+  counter-increment: row;
+  border-top: 1px solid #889d895e;
+  display: flex;
+  gap: 22px;
+  align-items: baseline;
+  padding: 16px 0;
+  margin: 0;
+}
+ol > li:before {
+  content: counter(row, decimal-leading-zero);
+  font: bold 20px "Barlow Condensed";
+  color: #4b6a2f;
+}
+.dark li:before {
+  color: var(--lime);
+}
+.photo,
+.portrait {
+  display: block;
+  width: 100%;
+  object-fit: cover;
+  aspect-ratio: 1.15;
+}
+.portrait {
+  margin-bottom: 28px;
+  object-position: 50% 38%;
+  aspect-ratio: 1.35;
+}
+.kent {
+  object-position: 50% 43%;
+}
+.end {
+  padding-block: 60px;
+}
+.end h2 {
+  margin: 0;
+  font-size: clamp(26px, 3vw, 42px);
+}
+footer {
+  border-top: 1px solid #ffffff40;
+  font-size: 14px;
+}
+footer .wrap {
+  padding-block: 46px;
+}
+footer nav {
+  flex-wrap: wrap;
+}
+footer a {
+  font-weight: 400;
+}
+.intro {
+  padding-block: 70px;
+}
+.intro h1 {
+  max-width: 19ch;
+}
+.intro p {
+  max-width: 65ch;
+}
+.tint,
+.test {
+  background: #e5ebda;
+}
+dl > div {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--line);
+  gap: 10px;
+  padding: 8px 0;
+  font-size: 15px;
+}
+dd {
+  margin: 0;
+  font-weight: 700;
+  text-align: right;
+}
+details {
+  border-top: 1px solid var(--line);
+  padding: 18px 0;
+}
+summary {
+  font-weight: 700;
+}
+details p {
+  margin: 12px 0;
+}
+.faq {
+  padding-bottom: 90px;
+  max-width: 830px;
+}
+.legal {
+  max-width: 810px;
+  padding-block: 70px;
+  min-height: 63vh;
+}
+.legal h2 {
+  font-size: 26px;
+  margin-top: 38px;
+}
+.legal p {
+  margin: 14px 0;
+}
+.contact {
+  align-items: start;
+}
+.contact h1 {
+  max-width: 14ch;
+}
+form {
+  background: #fff;
+  padding: clamp(22px, 3vw, 48px);
+  display: grid;
+  gap: 19px;
+  min-width: 0;
+}
+label {
+  font-weight: 700;
+  font-size: 15px;
+}
+input,
+select,
+textarea {
+  margin-top: 6px;
+  border: 1px solid #859786;
+  background: #fff;
+  width: 100%;
+  padding: 11px;
+  color: inherit;
+  font:
+    400 16px/1.4 Inter,
+    sans-serif;
+  display: block;
+  border-radius: 0;
+}
+.trap {
+  position: absolute;
+  left: -9999px;
+}
+.test {
+  padding: 16px;
+  font-size: 15px;
+}
+[role="alert"] {
+  color: #872b16;
+}
+@media (max-width: 870px) {
+  body {
+    font-size: 16px;
+  }
+  .menu {
+    display: block;
+    font: bold 14px Inter;
+    text-transform: uppercase;
+    background: none;
+    border: 0;
+    color: inherit;
+    padding: 15px 0 15px 12px;
+  }
+  header nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: white;
+    padding: 18px 6% 30px;
+  }
+  header nav.open {
+    display: grid;
+    gap: 20px;
+  }
+  header img {
+    width: 84px;
+    height: 84px;
+    margin-left: -10px;
+  }
+  .pair {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 28px;
+    padding-block: 50px;
+  }
+  .field > div:first-child,
+  .field > div:last-child {
+    align-self: stretch;
+    margin: 0;
+  }
+  .field figure {
+    margin: 0;
+  }
+  .end,
+  footer .wrap {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+  .end {
+    padding-block: 38px;
+  }
+  .intro {
+    padding-block: 52px;
+  }
+  .pitch {
+    width: 74%;
+  }
+  .hero {
+    background-size: cover, cover;
+  }
+  .portrait {
+    max-height: 450px;
+  }
+  .faq {
+    padding-bottom: 55px;
+  }
+}
+@media (max-width: 620px) {
+  .hero {
+    background-image:
+      linear-gradient(180deg, transparent 55px, #0d2b23 282px),
+      url("/images/property.jpg");
+    background-position:
+      center top,
+      center -22vw;
+    background-size:
+      100% 100%,
+      100% auto;
+  }
+  .pitch {
+    padding: 223px 0 28px;
+    width: 100%;
+  }
+  .pitch h1 {
+    font-size: clamp(34px, 11.45vw, 60px);
+    line-height: 1;
+    margin: 14px 0 20px;
+  }
+  .tag {
+    font-size: clamp(10px, 2.75vw, 12px);
+    letter-spacing: 0.75px;
+  }
+  h1 {
+    font-size: 46px;
+  }
+  h2 {
+    font-size: clamp(26px, 6.9vw, 34px);
+  }
+  .pitch p,
+  .intro p,
+  p {
+    font-size: 15px;
+    line-height: 1.52;
+  }
+  .btn {
+    width: 100%;
+  }
+  figcaption {
+    font-size: 12px;
+    gap: 16px;
+  }
+  figcaption span:before {
+    width: 18px;
+    margin-right: 6px;
+  }
+  footer nav {
+    gap: 16px;
+  }
+  dl > div {
+    font-size: 14px;
+  }
+  form {
+    margin-inline: -3vw;
+  }
+}
+ol>li:before{flex:none;white-space:nowrap}
