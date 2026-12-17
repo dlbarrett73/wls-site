@@ -209,38 +209,139 @@ p + h3,
   gap: 0 8%;
   padding-block: clamp(60px, 7vw, 106px);
 }
-.field > div:first-child {
-  align-self: end;
+.field-example {
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 6fr);
+  gap: 23px clamp(26px, 4vw, 64px);
+  align-items: start;
+  padding-block: clamp(54px, 6vw, 92px);
+  scroll-margin-top: 18px;
 }
-.field > div:last-child {
-  align-self: start;
-  margin-top: 16px;
+.field-example h2 {
+  font: 700 clamp(37px, 4.5vw, 66px)/1.02 "Barlow Condensed", sans-serif;
+  margin: 12px 0 16px;
 }
-.field figure {
-  grid-row: 1/3;
-  grid-column: 2;
+.field-example p {
+  font-size: 1rem;
+  line-height: 1.58;
 }
-svg {
-  width: 100%;
+.field-example .field-map {
+  grid-area: 1 / 2 / 4 / 3;
+  min-width: 0;
+}
+.field-map img {
   display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 13px;
 }
-figcaption {
+.field-map figcaption {
+  margin-top: 12px;
+}
+.field-map-legend {
   display: flex;
-  gap: 7%;
-  font-size: 13px;
+  flex-wrap: wrap;
+  gap: 4px 18px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  font-size: 0.875rem;
   font-weight: 700;
-  margin-top: 14px;
 }
-figcaption span:before {
+.field-map-legend li {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin: 0;
+}
+.field-map-legend li::before {
   content: "";
-  width: 26px;
+  width: 22px;
   border-top: 3px solid;
-  display: inline-block;
-  vertical-align: middle;
-  margin-right: 9px;
 }
-figcaption span:first-child:before {
-  border-top: 3px dashed #914022;
+.field-map-legend .legend-travel::before {
+  border-color: #77531e;
+}
+.field-map-legend .legend-access::before {
+  border-top-style: dashed;
+  border-color: #215e51;
+}
+.field-map-legend .legend-thermal::before {
+  border-top-style: dotted;
+  border-color: #a04432;
+}
+.field-map-legend .legend-wind::before {
+  border-color: #344e70;
+}
+.field-map figcaption a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-size: 0.875rem;
+  font-weight: 700;
+}
+.field-call,
+.stand-card {
+  border-radius: 12px;
+  padding: clamp(20px, 2.5vw, 31px);
+}
+.field-call {
+  background: var(--pine);
+  color: var(--paper);
+}
+.field-call h3 {
+  margin: 0 0 10px;
+  color: var(--lime);
+  font: 700 0.875rem/1.4 Inter, sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.065em;
+}
+.field-call .field-rest {
+  margin-top: 12px;
+  color: var(--lime);
+  font-weight: 700;
+}
+.field-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 20px;
+  font-weight: 700;
+}
+.field-actions a:not(.btn) {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+.stand-card {
+  border: 1px solid var(--line);
+  background: #fff;
+  scroll-margin-top: 18px;
+}
+.stand-card summary {
+  font: 700 clamp(24px, 2.6vw, 35px)/1.18 "Barlow Condensed", sans-serif;
+}
+.stand-card dl {
+  margin: 14px 0;
+}
+.stand-card dl > div {
+  display: grid;
+  gap: 2px;
+  font-size: 0.9375rem;
+}
+.stand-card dt {
+  font-weight: 700;
+}
+.stand-card dd {
+  text-align: left;
+  font-weight: 400;
+}
+.stand-card .stand-card-rule {
+  background: #e5ebda;
+  border-radius: 7px;
+  margin: 0;
+  padding: 12px 14px;
+  font-weight: 700;
 }
 ol {
   list-style: none;
@@ -452,13 +553,12 @@ textarea {
     gap: 28px;
     padding-block: 50px;
   }
-  .field > div:first-child,
-  .field > div:last-child {
-    align-self: stretch;
-    margin: 0;
+  .field-example {
+    grid-template-columns: minmax(0, 1fr);
+    padding-block: 50px;
   }
-  .field figure {
-    margin: 0;
+  .field-example .field-map {
+    grid-area: auto;
   }
   .end,
   footer .wrap {
@@ -524,13 +624,10 @@ textarea {
   .btn {
     width: 100%;
   }
-  figcaption {
-    font-size: 12px;
-    gap: 16px;
-  }
-  figcaption span:before {
-    width: 18px;
-    margin-right: 6px;
+  .field-map-legend {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 9px;
   }
   footer nav {
     gap: 16px;
