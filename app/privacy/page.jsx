@@ -15,7 +15,7 @@ export default function PrivacyPage() {
       <section>
         <p>LEGAL</p>
         <h1>Privacy Policy</h1>
-        <p>Last updated: September 19, 2025</p>
+        <p>Last updated December 16, 2026</p>
       </section>
 
       {/* Body */}
@@ -32,18 +32,21 @@ export default function PrivacyPage() {
             <h2>Information We Collect</h2>
             <ul>
               <li>
-                <span>Information you provide</span>: name, email, phone,
-                acreage, county, goals, timeline, and messages you submit via
-                forms.
+                <span>Website inquiries.</span> We ask for your name, preferred
+                contact method, corresponding email address or phone number, and
+                message. Strategy inquiries also ask for the property’s county,
+                state, and approximate acreage.
               </li>
               <li>
-                <span>Automatic data</span>: device and browser information, IP
-                address, pages viewed, and general analytics events.
+                <span>Site activity.</span> Our hosting provider may process IP
+                addresses and device or browser information for site operation
+                and security. We may collect general page and event information
+                when website analytics are enabled.
               </li>
               <li>
-                <span>Cookies</span>: small files used to remember preferences
-                and improve the site. You can typically disable cookies in your
-                browser settings.
+                <span>Referral source.</span> Your browser may remember a
+                supported campaign source for the current session. We save the
+                source label with your inquiry to understand how you found us.
               </li>
             </ul>
           </div>
@@ -90,6 +93,14 @@ export default function PrivacyPage() {
 
           <div>
             <h2>Data Retention</h2>
+            <p>
+              Vercel temporarily queues website inquiries for delivery to our
+              restricted Google Workspace register. We remove the queued contact
+              details and message after the register records the inquiry and the
+              delivery status is settled. Technical receipts help confirm
+              delivery and prevent duplicates. Internal email notifications
+              contain an inquiry type and reference.
+            </p>
             <p>
               We keep personal information only as long as needed for the
               purposes above, unless a longer period is required by law or for
@@ -154,8 +165,8 @@ export default function PrivacyPage() {
             <h2>Contact Us</h2>
             <p>
               Questions or requests? Email{" "}
-              <a href="mailto:info@whitetaillandsolutions.com">
-                info@whitetaillandsolutions.com
+              <a href="mailto:david@whitetaillandsolutions.com">
+                david@whitetaillandsolutions.com
               </a>{" "}
               or write to:
             </p>

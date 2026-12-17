@@ -7,10 +7,14 @@ export default function Page() {
     <main className="wrap legal">
       <span className="tag">Property information</span>
       <h1>Western Pennsylvania</h1>
-      <p>Contact us for current availability before making travel plans.</p>
       <a className="more" href="/properties/mahaffey-131">
-        Mahaffey 131 · Clearfield County →
+        Mahaffey 131 · Clearfield County · Sold →
       </a>
+      <p>
+        <a className="more" href="/capture/buyer">
+          Ask about another property →
+        </a>
+      </p>
     </main>
   );
 }

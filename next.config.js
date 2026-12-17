@@ -6,6 +6,7 @@ const routes = {
   "/services/consulting": "/property-strategy",
   "/why-it-matters": "/property-strategy",
   "/execution": "/property-strategy#implementation",
+  "/services/execution": "/property-strategy#implementation",
   "/services/implementation": "/property-strategy#implementation",
   "/capture/property-audit/thank-you": "/contact",
   "/capture/:old(property-audit|system-plan|consulting|implementation|execution)":
