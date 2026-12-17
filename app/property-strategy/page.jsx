@@ -15,46 +15,54 @@ export default function Strategy() {
         One consulting engagement for landowners who want more chances at mature
         bucks while protecting the quality of future hunts.
       </Intro>
-      <section className="wrap pair field" id="example">
-        <div>
-          <span className="tag">Inside the plan / Fictional example</span>
-          <h2>Would you hunt S-01 tonight?</h2>
+      <section className="wrap field-example" id="example" aria-labelledby="stand-example-title">
+        <div className="field-example-copy">
+          <span className="tag">Illustrated field example</span>
+          <h2 id="stand-example-title">How we’d hunt the higher setup</h2>
           <p>
-            You’ve got the right wind, but your son hunted the stand yesterday.
-            Check the shared log before you head out.
+            Verify the buck still passes the higher setup in daylight and check
+            where a light west wind carries scent at last light.
           </p>
         </div>
         <MapView />
-        <div className="guide">
-          <h3>S-01 · Field corner</h3>
+        <details className="stand-card" id="stand-card" open>
+          <summary>Stand card · Higher setup</summary>
           <dl>
-            {[
-              ["Wind from", "West or northwest"],
-              ["Window", "Evening only"],
-              ["Annual limit", "4 sits across all seasons"],
-              ["Minimum rest", "2 full days"],
-              ["Decision", "Rest this stand tonight"],
-            ].map(([a, b]) => (
-              <div key={a}>
-                <dt>{a}</dt>
-                <dd>{b}</dd>
-              </div>
-            ))}
+            <div>
+              <dt>Season</dt>
+              <dd>
+                Early archery, while the trail camera shows daylight travel to
+                this food plot.
+              </dd>
+            </div>
+            <div>
+              <dt>Time of day</dt>
+              <dd>Evening only.</dd>
+            </div>
+            <div>
+              <dt>Wind</dt>
+              <dd>
+                Light west wind carrying scent east, clear of the trail. Pass if
+                it won’t hold through entry, the sit, and exit.
+              </dd>
+            </div>
+            <div>
+              <dt>Entry and exit</dt>
+              <dd>Use the high-side route from parking both ways.</dd>
+            </div>
+            <div>
+              <dt>Sit budget</dt>
+              <dd>
+                Four sits total across all seasons, with at least two full days
+                off between sits.
+              </dd>
+            </div>
           </dl>
-          <details>
-            <summary>Open the S-01 stand card</summary>
-            <p>
-              After the rest period, confirm the wind and check that deer are
-              clear of the outer route. Follow the east edge in and out. If
-              you’d disturb feeding deer, pass on this spot.
-            </p>
-            <strong>Shared log · Yesterday</strong>
-            <p>
-              Evening, west wind. Second sit this year. Deer on the plot at last
-              light. Record how they reacted on exit.
-            </p>
-          </details>
-        </div>
+          <p className="stand-card-rule">
+            If you bump deer on the way in or out, reassess the route before
+            hunting it again.
+          </p>
+        </details>
       </section>
       <section className="tint">
         <div className="wrap pair">
@@ -69,8 +77,8 @@ export default function Strategy() {
           </div>
           <ol>
             <li>
-              Walk the proposed outer route outside hunting hours. Check
-              visibility and cover.
+              Walk the high-side route. Check cover and observe where scent
+              drifts as last light approaches.
             </li>
             <li>
               If the route works, mark it on the shared map and brief everyone

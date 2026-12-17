@@ -11,7 +11,7 @@ export default function Home() {
             <h1>
               Hunt mature bucks
               <br />
-              without wearing out
+              without burning
               <br />
               your best spots.
             </h1>
@@ -24,25 +24,33 @@ export default function Home() {
           </div>
         </div>
       </section>
-      <section className="wrap pair field">
-        <div>
-          <span className="tag">Field example / Illustrative property</span>
-          <h2>A mature buck shows up only after dark. Now what?</h2>
+      <section className="wrap field-example" id="field-example" aria-labelledby="field-example-title">
+        <div className="field-example-copy">
+          <span className="tag">Illustrated field example</span>
+          <h2 id="field-example-title">He’s moving in daylight. Can you hunt him here?</h2>
           <p>
-            Before planting another food plot, we’d look at what happens when
-            you leave the stand.
+            A trail camera catches him on the trail to the food plot. As last
+            light approaches, a wind check shows falling thermals carrying scent
+            from the hollow stand across the buck’s trail.
           </p>
         </div>
         <MapView />
-        <div>
+        <div className="field-call">
+          <h3>The call</h3>
           <p>
-            If the walk out pushes deer off the field, we’d check the outer
-            route for cover, wind and disturbance. If it works, change the exit
-            first. Then compare daylight activity before committing to more
-            habitat work.
+            At the higher setup, the light west wind carries scent east, clear
+            of his route. We’d hunt it only if that wind holds through the walk
+            in, the sit, and the walk out.
           </p>
-          <a className="more" href="/property-strategy#example">
-            Follow the decision into the stand guide →
+          <p className="field-rest">
+            For this stand, we’d leave at least two full days between sits to
+            protect that daylight pattern.
+          </p>
+        </div>
+        <div className="field-actions">
+          <CTA />
+          <a href="/property-strategy#stand-card">
+            See the stand card
           </a>
         </div>
       </section>
