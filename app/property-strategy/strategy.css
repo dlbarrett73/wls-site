@@ -1,0 +1,238 @@
+.strategy-intro {
+  background: linear-gradient(135deg, var(--pine) 25%, #1c4133);
+}
+
+.strategy-split {
+  display: grid;
+  grid-template-columns: minmax(0, 6fr) minmax(0, 4fr);
+  gap: clamp(28px, 5vw, 68px);
+  align-items: start;
+}
+
+.strategy-intro .strategy-split,
+.strategy-section,
+.strategy-case .strategy-split {
+  padding-block: clamp(48px, 6vw, 88px);
+}
+
+.strategy-intro h1 {
+  max-width: 21ch;
+  font-size: clamp(42px, 5.4vw, 78px);
+  line-height: 1.02;
+  text-wrap: balance;
+}
+
+.strategy-lead {
+  max-width: 63ch;
+  font-size: clamp(16px, 1.4vw, 19px);
+  line-height: 1.55;
+}
+
+.strategy-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 22px;
+  margin-top: 22px;
+}
+
+.strategy-actions a:not(.btn) {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-size: 0.9375rem;
+  font-weight: 700;
+}
+
+.strategy-fit {
+  align-self: center;
+  padding: clamp(20px, 3vw, 36px);
+  background: #ffffff0b;
+  border: 1px solid #ffffff45;
+  border-radius: 14px;
+}
+
+.strategy-fit h2,
+.strategy-case-call h3 {
+  margin: 0 0 12px;
+}
+
+.strategy-fit h2 {
+  font-size: clamp(22px, 3vw, 30px);
+}
+
+.strategy-fit ul {
+  padding-inline-start: 18px;
+  margin: 0;
+}
+
+.strategy-fit li::marker {
+  color: var(--lime);
+}
+
+.strategy-fit li:last-child {
+  margin-bottom: 0;
+}
+
+.strategy-section {
+  scroll-margin-top: 20px;
+}
+
+.strategy-section h2,
+.strategy-case h2 {
+  margin-top: 0;
+  text-wrap: balance;
+}
+
+.strategy-case h2 {
+  margin-top: 12px;
+}
+
+.strategy-deliverables-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 58fr) minmax(0, 42fr);
+  gap: clamp(18px, 2.5vw, 34px);
+  align-items: start;
+  margin-top: 26px;
+}
+
+.strategy-deliverables {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.strategy-deliverables > div,
+.strategy-case-call {
+  padding: clamp(20px, 2.5vw, 30px);
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 13px;
+}
+
+.strategy-deliverables h3,
+.strategy-excerpt h3,
+.strategy-steps h3 {
+  font: 700 clamp(22px, 2.3vw, 30px)/1.15 "Barlow Condensed", sans-serif;
+  margin: 0 0 8px;
+}
+
+.strategy-excerpt {
+  min-width: 0;
+  padding: clamp(17px, 2vw, 26px);
+  background: #e5ebda;
+  border: 1px solid var(--line);
+  border-radius: 13px;
+  scroll-margin-top: 20px;
+}
+
+.strategy-excerpt h3 {
+  margin-block: 6px 14px;
+}
+
+.strategy-excerpt img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  background: #fff;
+}
+
+.strategy-excerpt-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-size: 0.875rem;
+  font-weight: 700;
+}
+
+.strategy-excerpt-text {
+  padding: 12px 0 0;
+}
+
+.strategy-excerpt-text summary {
+  min-height: 28px;
+}
+
+.strategy-excerpt-text h4 {
+  margin: 14px 0 5px;
+}
+
+.strategy-excerpt-text p {
+  margin: 0 0 8px;
+  font-size: 0.9375rem;
+}
+
+.strategy-example {
+  border-top: 1px solid var(--line);
+}
+
+.strategy-example-media {
+  grid-area: 1 / 2 / 3 / 3;
+  min-width: 0;
+}
+
+.strategy-example-media .field-map {
+  grid-area: auto;
+}
+
+.strategy-field-check {
+  margin-top: 12px;
+}
+
+.strategy-field-check ol {
+  margin-top: 12px;
+}
+
+.strategy-field-check li {
+  padding-block: 10px;
+  gap: 12px;
+  font-size: 0.9375rem;
+}
+
+.strategy-case .strategy-split {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+}
+
+.strategy-case-reason {
+  margin-top: 14px;
+  font-weight: 700;
+}
+
+.strategy-process {
+  grid-template-columns: minmax(0, 4fr) minmax(0, 6fr);
+}
+
+.strategy-steps li {
+  padding-block: 13px;
+  gap: 16px;
+}
+
+@media (max-width: 870px) {
+  .strategy-split,
+  .strategy-case .strategy-split,
+  .strategy-deliverables-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .strategy-example-media {
+    grid-area: auto;
+  }
+}
+
+@media (max-width: 620px) {
+  .strategy-intro .strategy-split {
+    padding-block: 42px;
+  }
+
+  .strategy-actions {
+    margin-top: 18px;
+    row-gap: 4px;
+  }
+
+  .strategy-deliverables {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
