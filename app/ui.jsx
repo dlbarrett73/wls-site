@@ -5,11 +5,14 @@ export function CTA() {
     </a>
   );
 }
-export function End() {
+export function End({ children }) {
   return (
     <section className="dark">
       <div className="wrap end">
-        <h2>What’s limiting your property?</h2>
+        <div className="end-copy">
+          <h2>What’s limiting your property?</h2>
+          {children && <p>{children}</p>}
+        </div>
         <CTA />
       </div>
     </section>

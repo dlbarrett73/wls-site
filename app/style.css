@@ -209,6 +209,38 @@ p + h3,
   gap: 0 8%;
   padding-block: clamp(60px, 7vw, 106px);
 }
+.home-deliverables .pair {
+  padding-bottom: clamp(30px, 5vw, 62px);
+}
+.home-plan-excerpt {
+  padding: clamp(16px, 3vw, 30px);
+  border: 1px solid var(--line);
+  background: #eeefe4;
+}
+.home-plan-excerpt h3 {
+  margin-top: 8px;
+}
+.home-plan-excerpt img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-bottom: 14px;
+}
+.home-plan-excerpt .more,
+.home-team .more {
+  margin-top: 14px;
+}
+.home-team {
+  padding-block: 26px clamp(46px, 6vw, 78px);
+  border-top: 1px solid var(--line);
+}
+.home-team p {
+  max-width: 73ch;
+}
+.home-team p + p,
+.end-copy p {
+  margin-top: 12px;
+}
 .field-example {
   display: grid;
   grid-template-columns: minmax(0, 4fr) minmax(0, 6fr);
@@ -389,6 +421,12 @@ ol > li:before {
 .end h2 {
   margin: 0;
   font-size: clamp(26px, 3vw, 42px);
+}
+.end-copy p {
+  max-width: 58ch;
+}
+.end > .btn {
+  flex-shrink: 0;
 }
 footer {
   border-top: 1px solid #ffffff40;
