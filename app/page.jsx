@@ -66,47 +66,111 @@ export default function Home() {
             </p>
           </div>
           <ol>
-            {[
-              "Protect the places deer feel secure.",
-              "Plan the walk in and the walk out.",
-              "Use native food and plantings to shape where deer feed.",
-              "Work with the routes deer already travel.",
-              "Limit disturbance and give stands time to rest.",
-            ].map((v) => (
-              <li key={v}>{v}</li>
-            ))}
+            <li>
+              <span>
+                <strong>Protect secure cover.</strong>{" "}
+                Give mature bucks places to bed and move in daylight without
+                being disturbed.
+              </span>
+            </li>
+            <li>
+              <span>
+                <strong>Get in and out clean.</strong>{" "}
+                Plan routes for the right winds so deer are less likely to see,
+                hear, or smell you on the way to and from the stand.
+              </span>
+            </li>
+            <li>
+              <span>
+                <strong>Put food where it helps.</strong>{" "}
+                Use existing food and new plantings to help keep deer on your
+                land and influence how they travel from cover.
+              </span>
+            </li>
+            <li>
+              <span>
+                <strong>Set up where daylight travel gives you a chance.</strong>{" "}
+                Use terrain, cover, and existing trails to find where a buck is
+                likely to pass within range.
+              </span>
+            </li>
+            <li>
+              <span>
+                <strong>Know when to hunt and when to stay out.</strong>{" "}
+                Set limits for each stand, give it time to rest, and adjust when
+                cameras or sightings show the pattern changing.
+              </span>
+            </li>
           </ol>
         </div>
       </section>
-      <section className="wrap pair">
-        <img
-          loading="lazy"
-          className="photo"
-          alt="Field work at the edge of a planting"
-          src="/images/implementation.jpg"
-        />
-        <div>
-          <span className="tag">What you take home</span>
-          <h2>One plan everyone on your land can use.</h2>
+      <section className="wrap home-deliverables" aria-labelledby="home-deliverables-title">
+        <div className="pair">
+          <div>
+            <span className="tag">What you take home</span>
+            <h2 id="home-deliverables-title">Know where to hunt and what to improve first.</h2>
+            <ul>
+              <li>
+                <strong>Maps and stand cards.</strong>{" "}
+                Choose a stand that fits the wind, time of day, phase of the
+                season, and pressure rules.
+              </li>
+              <li>
+                <strong>Pressure rules and a shared hunting log.</strong>{" "}
+                Know how often to hunt a stand and when it’s ready to hunt again.
+              </li>
+              <li>
+                <strong>A project checklist in priority order.</strong>{" "}
+                See what to change first and what to leave alone.
+              </li>
+            </ul>
+            <a className="more" href="/property-strategy">
+              Explore the Property Strategy →
+            </a>
+          </div>
+          <figure className="home-plan-excerpt">
+            <figcaption>
+              <span className="tag">Redacted client plan excerpt</span>
+              <h3>Implementation checklist</h3>
+            </figcaption>
+            <img
+              src="/images/property-strategy-checklist-excerpt.webp"
+              width="1512"
+              height="537"
+              loading="lazy"
+              decoding="async"
+              alt="Checklist entries for before planting and before each hunt, with private details redacted."
+            />
+            <p>See what the plan asks you to check before planting and before each hunt.</p>
+            <a className="more" href="/property-strategy#plan-excerpt">
+              Read the redacted excerpt →
+            </a>
+          </figure>
+        </div>
+        <div className="home-team">
+          <h3>Who builds your plan</h3>
           <p>
-            The Blueprint for Giants® Property Strategy connects a property map,
-            stand and wind guide, shared hunting log and prioritized projects.
-            You’ll know what to change first, what to leave alone and what to
-            watch as conditions change.
+            <strong>Kent Shick</strong> has worked in habitat management and
+            consulting since 2011. A Penn State graduate, he studied forestry
+            and wildlife management and helped pioneer studies at the
+            university’s Deer Lab. He harvested a target buck on his third sit
+            in each of three consecutive seasons.
           </p>
-          <a className="more" href="/property-strategy">
-            Explore the Property Strategy →
-          </a>
           <p>
-            Based in western Pennsylvania, David Barrett and Kent Shick bring a
-            landowner’s perspective and forestry experience to the same table.
+            <strong>David Barrett</strong> brings the perspective of a landowner
+            who hunts with his family and wants to pass that tradition on to the
+            next generation. He helps families agree on what to protect, what
+            to improve, and how to hunt the property together.
           </p>
           <a className="more" href="/about">
             Meet David and Kent →
           </a>
         </div>
       </section>
-      <End />
+      <End>
+        Tell us about your land and the decision you’re facing. If it’s a fit,
+        we’ll talk through your goals, scope, and cost before you commit.
+      </End>
     </main>
   );
 }
